@@ -13,7 +13,9 @@ npx @deepseek-ai/dsh plugin --profile web add github:MetatechID/dsh-nodehelix
 npx @deepseek-ai/dsh web
 ```
 
-Open **Settings → Models**, choose **NodeHelix** and paste your key, or set `NODEHELIX_API_KEY` before you start `dsh`. Then pick a NodeHelix model in the model picker.
+If a **Get started** box asks for a DeepSeek account, close it. Open **Settings → Models**, press **Edit** next to **NodeHelix**, paste your key and press **Apply**, or set `NODEHELIX_API_KEY` before you start `dsh`. Then pick a NodeHelix model in the model picker.
+
+![The DeepSeek Harness model picker listing nine NodeHelix models](docs/model-picker.png)
 
 Create a key at https://nodehelix.io/dashboard/ai. NodeHelix is prepaid. Prices: https://nodehelix.io/pricing.md
 
