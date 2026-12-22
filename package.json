@@ -1,0 +1,17 @@
+{
+  "name": "dsh-nodehelix",
+  "version": "0.1.0",
+  "description": "NodeHelix model provider for DeepSeek Harness (dsh): DeepSeek, GLM and Seed chat models with one API key",
+  "type": "module",
+  "license": "MIT",
+  "author": "NodeHelix by Metatech <support@nodehelix.io>",
+  "homepage": "https://github.com/MetatechID/dsh-nodehelix#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/MetatechID/dsh-nodehelix.git" },
+  "bugs": "https://github.com/MetatechID/dsh-nodehelix/issues",
+  "keywords": ["dsh-plugin", "deepseek-harness", "dsh", "deepseek", "glm", "llm", "openai-compatible"],
+  "files": ["cordis.patch.yml"],
+  "engines": { "dsh": ">=0.3.0-rc.4 <0.4.0" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "devDependencies": { "yaml": "^2.8.0" }
+}

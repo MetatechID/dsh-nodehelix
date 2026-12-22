@@ -1,0 +1,55 @@
+- insert:
+    - id: llm-pi-ai-nodehelix
+      name: '@deepseek-ai/dsh-llm-pi-ai/provider'
+      config:
+        provider: nodehelix
+        displayName: NodeHelix
+        apiKeyEnv: NODEHELIX_API_KEY
+        api: openai-completions
+        baseURL: https://nodehelix.io/api/v1
+        models:
+          - id: deepseek-v4.1-flash
+            name: DeepSeek V4.1 Flash
+            contextWindow: 1024000
+            maxTokens: 32768
+            input: [text, image]
+          - id: deepseek-v4.1-flash-economy
+            name: DeepSeek V4.1 Flash Economy
+            contextWindow: 1024000
+            maxTokens: 32768
+            input: [text, image]
+          - id: deepseek-v4-pro
+            name: DeepSeek V4 Pro
+            contextWindow: 1024000
+            maxTokens: 32768
+            input: [text]
+          - id: glm-5.4
+            name: GLM 5.4
+            contextWindow: 1024000
+            maxTokens: 32768
+            input: [text, image]
+          - id: glm-5.3-flash
+            name: GLM 5.3 Flash
+            contextWindow: 1024000
+            maxTokens: 32768
+            input: [text, image]
+          - id: glm-5.2
+            name: GLM 5.2
+            contextWindow: 1024000
+            maxTokens: 32768
+            input: [text]
+          - id: seed-2.1-turbo
+            name: Seed 2.1 Turbo
+            contextWindow: 256000
+            maxTokens: 32768
+            input: [text, image]
+          - id: seed-2.0-pro
+            name: Seed 2.0 Pro
+            contextWindow: 256000
+            maxTokens: 32768
+            input: [text, image]
+          - id: seed-2.0-code
+            name: Seed 2.0 Code
+            contextWindow: 262144
+            maxTokens: 32768
+            input: [text, image]
